@@ -43,13 +43,20 @@
         z-index: 10;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-C6Yi2AHO.js"></script>
+    <script type="module" crossorigin src="./assets/index-CU88i_ti.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CfMjmEPP.css">
   </head>
   <body>
-        <div id="island-loading" role="status" style="position:fixed;inset:0;z-index:20;display:grid;place-content:center;text-align:center;color:#184653;background:linear-gradient(#8fcef0,#ffe7c2 56%,#91e3db 56%,#45bad2);font:500 16px system-ui">
-          <strong style="font-size:clamp(32px,7vw,74px);letter-spacing:.07em">THIRD SPACES</strong>
-          <span>Loading the island…</span>
-        </div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="island-emblem" viewBox="0 0 180 144">
+        <circle cx="92" cy="72" r="63" fill="#ffba57" stroke="#fff7de" stroke-width="7"/>
+        <path fill="#ff8060" d="M30 78h124a63 63 0 01-124 0"/>
+        <path fill="none" stroke="#fff8db" stroke-width="5" stroke-linecap="round" d="M16 81h48m49 7h54M110 50q10-3 14 4 6-8 14-7"/>
+        <path fill="#975538" d="M75 108Q95 68 64 36q40 26 27 72"/>
+        <path fill="#10575c" d="M65 41Q32 49 26 73q-8-30 26-38Q33 27 12 42q11-29 49-13Q50 12 32 9q29-5 35 18 15-27 45-15-24 3-36 21 31-16 44 12-20-9-42-5 21 5 18 28-13-20-31-27"/>
+        <path fill="#ffebad" d="M22 112q62-40 138 0"/>
+        <path stroke="#13778b" stroke-linecap="round" stroke-width="9" fill="none" d="M12 113q24-9 50 0t51 0 54 0M49 129h72"/>
+      </symbol></svg>
+    <div id="island-loading" role="status" class="arrival"><svg class="isle-mark" aria-hidden="true"><use href="#island-emblem"/></svg><small>THIRD SPACES</small><strong>Welcome to the island</strong><progress aria-label="Loading"></progress><span>Open the island map with M or View</span></div>
     <div id="app"></div>
     <div id="ui-root"></div>
   </body>
