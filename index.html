@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Third Spaces</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #7fd4ff;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      #app {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+      #app > canvas,
+      body > canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+      #ui-root {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 10;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-C6Yi2AHO.js"></script>
+  </head>
+  <body>
+        <div id="island-loading" role="status" style="position:fixed;inset:0;z-index:20;display:grid;place-content:center;text-align:center;color:#184653;background:linear-gradient(#8fcef0,#ffe7c2 56%,#91e3db 56%,#45bad2);font:500 16px system-ui">
+          <strong style="font-size:clamp(32px,7vw,74px);letter-spacing:.07em">THIRD SPACES</strong>
+          <span>Loading the island…</span>
+        </div>
+    <div id="app"></div>
+    <div id="ui-root"></div>
+  </body>
+</html>
