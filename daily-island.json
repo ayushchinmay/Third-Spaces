@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "notes": [
+    {
+      "title": "Starlight in S106",
+      "body": "An astronomy picture from NASA shows S106, a region where new stars are taking shape. Its nickname is the Celestial Snow Angel.",
+      "source": "NASA Science · 25 Dec 2026"
+    },
+    {
+      "title": "Making things together",
+      "body": "The Smokies shared plans for Appalachian holiday gatherings with music and hands-on crafts. What would you bring to an island craft table?",
+      "source": "Great Smoky Mountains National Park · 4 Dec 2026"
+    },
+    {
+      "title": "An evening on the record",
+      "body": "The American Folklife Center looked back at a musical gathering in 1976. Even some of the visiting speakers joined in the music.",
+      "source": "Library of Congress · Folklife Today · 16 Dec 2026"
+    },
+    {
+      "title": "A cloud made of stars",
+      "body": "NASA shared a view of the Large Magellanic Cloud. What looks like a misty patch of sky is a whole neighboring galaxy.",
+      "source": "NASA Image of the Day · 22 Dec 2026"
+    }
+  ],
+  "puzzle": {
+    "question": "A red shell is lighter than a blue one. A gold shell is heavier than the blue one. Which is lightest?",
+    "choices": [
+      "Gold",
+      "Red",
+      "Blue"
+    ],
+    "answer": 1
+  },
+  "puzzles": [
+    {
+      "question": "A red shell is lighter than a blue one. A gold shell is heavier than the blue one. Which is lightest?",
+      "choices": [
+        "Gold",
+        "Red",
+        "Blue"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "I have a face and two hands, but I can’t clap. What am I?",
+      "choices": [
+        "A palm tree",
+        "A crab",
+        "A clock"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Luz picks one flower on each of five mornings and gives two away. How many does she keep?",
+      "choices": [
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "I show the cove in my glass, but my frame stays on the cottage wall. What am I?",
+      "choices": [
+        "A compass",
+        "A photograph",
+        "A tide pool"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "A reef lies east of the pier. In which direction is the pier from the reef?",
+      "choices": [
+        "East",
+        "North",
+        "West"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "A basket holds three mangoes and four more are added. How many more would make ten?",
+      "choices": [
+        "Three",
+        "Four",
+        "Seven"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "You pass the kayak in second place. What place are you in now?",
+      "choices": [
+        "Third",
+        "Second",
+        "First"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Three kayaks leave the pier. Each carries two paddlers. How many people are on the water?",
+      "choices": [
+        "Five",
+        "Nine",
+        "Six"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "A lantern blinks blue, gold, gold, blue, gold, gold. Which color comes next?",
+      "choices": [
+        "Blue",
+        "Gold",
+        "Green"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "A turtle swims north and then turns left. Which way is it swimming now?",
+      "choices": [
+        "East",
+        "West",
+        "South"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Kai pours eight cups of tea in two equal rows. How many cups are in one row?",
+      "choices": [
+        "Three",
+        "Six",
+        "Four"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "I travel around the island without moving from my tower. What am I?",
+      "choices": [
+        "A beam of light",
+        "A kayak",
+        "A butterfly"
+      ],
+      "answer": 0
+    }
+  ]
+}
