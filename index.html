@@ -43,7 +43,7 @@
         z-index: 10;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-MTnhVrtS.js"></script>
+    <script type="module" crossorigin src="./assets/index-btMeGcEI.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CfMjmEPP.css">
   </head>
   <body>
@@ -57,6 +57,43 @@
         <path stroke="#13778b" stroke-linecap="round" stroke-width="9" fill="none" d="M12 113q24-9 50 0t51 0 54 0M49 129h72"/>
       </symbol></svg>
     <div id="island-loading" role="status" class="arrival"><svg class="isle-mark" aria-hidden="true"><use href="#island-emblem"/></svg><small>THIRD SPACES</small><strong>Welcome to the island</strong><progress aria-label="Loading"></progress><span>Open the island map with M or View</span></div>
+    <!-- Inert track catalog. Vite fingerprints the URLs. Keep the v1 save order and append new entries. -->
+    <template id="island-tracks">
+      <source src="./assets/Palm-Letters-B_AecPLe.mp3" data-station="1" title="Palm Letters">
+      <source src="./assets/Last-Ferry-BChztlfO.mp3" data-station="2" title="Last Ferry">
+      <source src="./assets/Sea-of-Glass-CBcUhZeU.mp3" data-station="3" title="Sea of Glass">
+      <source src="./assets/Mango-Grove-qr4JqfqX.mp3" data-station="1" title="Mango Grove">
+      <source src="./assets/Lazy-Sunday-T0fTxMK6.mp3" data-station="2" title="Lazy Sunday">
+      <source src="./assets/Firefly-Bay-CBilgRi2.mp3" data-station="3" title="Firefly Bay">
+      <source src="./assets/Porch-by-the-Sea-ukEG2r9H.mp3" data-station="1" title="Porch by the Sea">
+      <source src="./assets/Papaya-Skies-Cxt7erHL.mp3" data-station="1" title="Papaya Skies">
+      <source src="./assets/Guava-and-Cream-CWAveOMJ.mp3" data-station="2" title="Guava and Cream">
+      <source src="./assets/Corner-Table-Cw1QqMrN.mp3" data-station="2" title="Corner Table">
+      <source src="./assets/Silver-Moorings-2dgvOPfD.mp3" data-station="3" title="Silver Moorings">
+      <source src="./assets/Lantern-Wake-DOWm9Baf.mp3" data-station="3" title="Lantern Wake">
+    </template>
+    <template id="island-radio">
+      <button type="button" class="music-key" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+          <path d="M9 5 21 2v14a3.8 3.2 0 1 1-2-2.8V7l-8 2v9a3.8 3.2 0 1 1-2-2.8Z"/>
+          <path class="mute" d="M4 3l17 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      </button>
+      <dialog class="island-radio" aria-label="Island radio">
+        <header>Island radio <span class="status"></span>
+          <button type="button" aria-label="Close radio" class="close">×</button></header>
+        <section>
+          <button type="button" aria-label="Previous station" class="prev">‹</button>
+          <span aria-live="polite"><strong></strong><span class="track"></span></span>
+          <button type="button" aria-label="Next station" class="next">›</button>
+        </section>
+        <footer>
+          <button type="button" class="toggle"></button>
+          <button type="button" class="skip">Skip</button>
+          <input type="range" min="0" max="100" aria-label="Music volume">
+          <output></output>
+        </footer><p></p>
+      </dialog>
+    </template>
     <div id="app"></div>
     <div id="ui-root"></div>
   <template id="third-party-notices"><pre>three
