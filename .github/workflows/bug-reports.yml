@@ -1,0 +1,58 @@
+name: Archive player bug reports
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      number:
+        description: Optional existing bug issue number to re-archive. Blank verifies the archive branch.
+        type: string
+        required: false
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: bug-report-archive-${{ github.event.issue.number || inputs.number || github.run_id }}
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.repository == 'ayushchinmay/Third-Spaces' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, '[Bug]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Write a JSON snapshot to the reports branch only
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync } from 'node:fs'
+          const event = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'))
+          const branch = 'bug-reports'
+          const api = 'https://api.github.com/repos/ayushchinmay/Third-Spaces/'
+          async function request(path, body, optional = false) {
+            const response = await fetch(api + path, {
+              method: body ? 'PUT' : 'GET', redirect: 'error',
+              headers: { Authorization: 'Bearer ' + process.env.TOKEN, 'Content-Type': 'application/json' },
+              body: body && JSON.stringify(body)
+            })
+            if (optional && response.status === 404) return
+            if (!response.ok) throw Error('Archive API returned ' + response.status)
+            return response.json()
+          }
+          const number = Number(event.issue?.number || event.inputs?.number || 0)
+          if (number === 0) {
+            await request('branches/' + branch)
+            console.log('Verified bug-reports branch')
+          } else {
+            if (!Number.isSafeInteger(number) || number < 1) throw Error('Invalid issue number')
+            const issue = event.issue || await request('issues/' + number)
+            if (issue.pull_request || !/^\[bug\]/i.test(issue.title)) throw Error('Expected a bug report')
+            const data = { number, url: issue.html_url, created: issue.created_at, title: issue.title, body: issue.body }
+            const content = Buffer.from(JSON.stringify(data, null, 2) + '\n').toString('base64')
+            const path = 'contents/Bug%20Reports/issue-' + number + '.json'
+            const existing = await request(path + '?ref=' + branch, undefined, true)
+            if (existing?.content?.replace(/\s/g, '') !== content) {
+              await request(path, { message: 'Archive bug report #' + number, branch, content, sha: existing?.sha })
+            }
+          }
+          NODE
