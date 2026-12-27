@@ -26,7 +26,7 @@
 <path d="M-65 74l2-10h4l2 10Z" fill="#fffbe8" stroke="#234e5c" stroke-width="1.1"/>
 <path d="M-64 69h6" stroke="#db634c" stroke-width="2"/>
 <path d="M-65 64l4-4 4 4Z" fill="#c7493a" stroke="#704332"/>
-<path d="M-67-33l5-7h6l5 7z" fill="#ffe3aa" stroke="#835738"/>
-<path d="M-65-33l3-5 3 5" fill="#33787a"/>
+<path d="M-68-38h8v5h-8z" fill="#ffe3aa" stroke="#835738"/>
+<path d="M-69-37l5-4 5 4zM-64-36h2v3h-2z" fill="#187573" stroke="#174653" stroke-width=".5"/>
 <path d="M-10 106l5-1m2 12 2-5" stroke="#94b853" stroke-width="3"/>
 </g><g transform="translate(27 -13)"><rect x="-6" y="-3" width="12" height="7" rx="1" fill="#8d442f"/><path d="M-6 0l2 -4h8l2 4z" fill="#f87a4e"/><path d="M-6 0h12" stroke="#ffe6a9"/></g><g transform="translate(128 -38)"><rect x="-8" y="-3" width="16" height="7" rx="1" fill="#8d442f"/><path d="M-8 0l2 -4h12l2 4z" fill="#f87a4e"/><path d="M-8 0h16" stroke="#ffe6a9"/></g><g transform="translate(-87 -109)"><rect x="-4.5" y="-3" width="9" height="7" rx="1" fill="#8d442f"/><path d="M-4.5 0l2 -4h5l2 4z" fill="#f87a4e"/><path d="M-4.5 0h9" stroke="#ffe6a9"/></g><g transform="translate(-86 41)"><rect x="-3.5" y="-3" width="7" height="7" rx="1" fill="#8d442f"/><path d="M-3.5 0l2 -4h3l2 4z" fill="#f87a4e"/><path d="M-3.5 0h7" stroke="#ffe6a9"/></g></svg>
