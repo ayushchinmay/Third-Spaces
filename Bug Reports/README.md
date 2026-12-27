@@ -1,0 +1,2 @@
+# Bug Reports
+Use **Report Bug** in the pause menu to review and submit a public GitHub issue. Please omit personal information. Issues with titles starting with `[Bug]` are eligible for a JSON snapshot here. Follow the issue link for updates and discussion. Only the compiled game is hosted on Pages.
