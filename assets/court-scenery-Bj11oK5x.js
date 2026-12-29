@@ -1,0 +1,17 @@
+import{w as q}from"./cozyCraft-AQDi3Bv3.js";import{I as M,C as g,aa as y,d1 as x,a6 as z,B as C,b0 as b,dg as I,cI as F,g as w,cp as G,cs as T,db as V,S as j,d7 as k,cq as B}from"./three-core-Dm3gygUz.js";const{PI:D,cos:P,sin:S}=Math,X=new w(0,1,0);function Y(r,c,e,o,n,i=9){const a=c.clone().lerp(e,.5);r.part(new k(o,o,e.distanceTo(c),i).applyQuaternion(new B().setFromUnitVectors(X,e.clone().sub(c).normalize())),a.x,a.y,a.z,n)}function _(r,c,e,o,n,i,a,s){r.part(new x(1,11,7).scale(n,i,a),c,e,o,s)}function W(r,c,e,o){const n=q(new F);for(let t=0;t<11;t++){const l=p=>new w(.65*p*p,p*5,-p*.39);Y(n,l(t/11),l((t+1)/11),.205-t*.007,t%2?11167040:12482883)}for(let t=0;t<16;t++){const l=t*2.4,p=t%3,u=2.12+.39*p,f=new x(1,12,8),h=f.attributes.position;for(let d=0;d<h.count;d++){const v=.5+.5*h.getX(d);h.setXYZ(d,u*v,.115*h.getY(d)+3.63*v*(1-v)+v*(.66-.82*p),.386*h.getZ(d))}f.computeVertexNormals(),n.part(f.rotateY(l),.65,5,-.39,[o,1406030,3248211,1271384][t%4]),t<4&&_(n,.65+.21*P(l),4.81,-.39+.21*S(l),.18,.224,.18,t%2?11364382:15308836)}const i=n.finish(new w,"Fronds"),a=new G(i.geometry,i.material,c.length*2),s=new T;let m=0;for(const t of[-1,1])for(const[l,p,u]of c)s.position.set(t*l,0,p),s.rotation.y=m*2.37,s.scale.setScalar(u*.2*(1+.043*S(m))),s.updateMatrix(),a.setMatrixAt(m++,s.matrix);a.name=e+" · date palms",a.receiveShadow=a.castShadow=!0,r.add(a)}function Z(r,c,e){const o=new g,n=new g,i=new g,a={value:0},s={value:0},m={value:0},t="varying vec3 p;void main(){p=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}",l=new y(new x(236,48,22),new z({side:C,depthWrite:!1,vertexShader:t,uniforms:{haze:{value:o},upper:{value:n},night:a,glow:s},fragmentShader:`varying vec3 p;uniform vec3 upper,haze;uniform float night,glow;
+    void main(){
+      vec3 d=normalize(p);
+      vec3 c=mix(haze,upper,smoothstep(-.01,.19,d.y));
+      float r=distance(d,normalize(vec3(-.135,.038,-1.)));
+      c+=vec3(1.,.62,.27)*glow*(.82*exp(-6.*r)+1.9*(1.-smoothstep(.022,.025,r)));
+      vec2 uv=vec2(atan(d.x,-d.z),asin(d.y))*110.;
+      float star=step(.982,fract(sin(dot(floor(uv),vec2(67.76,13.86)))*1237.758));
+      gl_FragColor=vec4(c+star*night*(1.-smoothstep(.0,.16,length(fract(uv)-.5))),1.);
+    }`})),p=new y(new b(355,344).rotateX(-D/2),new z({vertexShader:t,uniforms:{sea:{value:i},haze:{value:o},seconds:m,glow:s},fragmentShader:`varying vec3 p;uniform float seconds,glow;uniform vec3 sea,haze;
+    void main(){
+      vec2 q=p.xz;
+      float wave=sin(4.4*q.y+sin(q.x*.96)+seconds*.94)+sin(q.y*2.4-q.x*1.4+seconds*.67);
+      float light=exp(-abs(q.x-.135*(q.y-25.))*.32);
+      vec3 water=sea*(1.+wave*.068)+haze*smoothstep(1.66,1.98,wave)*(.34+.72*light*glow);
+      gl_FragColor=vec4(mix(water,haze,smoothstep(49.,168.,length(q))),1.);
+    }`}));p.position.y=e,c.add(l,p);const u=r.fog=new I(15727871,.006);return{dome:l,haze:o,upper:n,sea:i,night:a,glow:s,seconds:m,fog:u}}function E(r,c){const e=document.createElement("canvas");e.width=e.height=r,c(e.getContext("2d"));const o=new V(e);return o.colorSpace=j,o}function A(r,c){r.material.color.setHex(c);const e=E(256,o=>{const n=o.createImageData(256,256);let i=2501;for(let a=0;a<n.data.length;a+=4){i=Math.imul(i,1664525)+1013904223>>>0;const s=207+48*i/4294967296;n.data.set([s,s,s,255],a)}o.putImageData(n,0,0)});e.wrapS=e.wrapT=M,e.repeat.set(r.geometry.parameters.width/4,r.geometry.parameters.depth/4),e.anisotropy=4,r.material.map=e}export{Y as a,_ as b,E as c,Z as h,W as p,A as s};
