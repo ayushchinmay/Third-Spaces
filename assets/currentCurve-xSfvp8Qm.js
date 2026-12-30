@@ -1,0 +1,1 @@
+import{q as o}from"./records-DYqIXc_v.js";import{bY as b,bZ as l}from"./island-loop-7pwNhV69.js";function g(){const s=[];for(let t=0;t<o.length;t++){const[a,c,m,p]=o[t],[h,i,u,f]=o[(t+1)%o.length],n=Math.hypot(h-a,i-c),r=Math.ceil(n*8);for(let e=0;e<r;e++)s.push({x:l(a,h,m*n,u*n,e/r),z:l(c,i,p*n,f*n,e/r)})}return new b(s)}const x=g();function z(){return x}export{z as s};
